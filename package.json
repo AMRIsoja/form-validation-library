@@ -1,0 +1,33 @@
+{
+  "name": "form-validation-library",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript-first form validation library with fluent API support.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "validation",
+    "typescript",
+    "form-validation",
+    "validator",
+    "zod",
+    "yup"
+  ],
+  "author": "Abdulaziz Muhammad Rabiu",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.7"
+  }
+}
